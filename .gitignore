@@ -1,0 +1,9 @@
+.env 
+
+llm_calls.jsonl
+
+.vscode 
+
+__pycache__/
+
+day2_groq_results.json
